@@ -78,6 +78,7 @@ I highly recommend that you take the time to watch [Andrej Karpathy](https://git
 
 ## MCP Servers
 - [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single ~8 MB Rust MCP server for signed-in Chrome, background desktop GUI, persistent PTYs, and local files.
 
 ## Models, Development Tools and Frameworks
 - [OmniParser: A general screen parsing tool, which interprets/converts UI screenshot to structured format, to improve existing LLM based UI agent](https://huggingface.co/microsoft/OmniParser)
