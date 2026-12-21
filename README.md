@@ -71,6 +71,7 @@ I highly recommend that you take the time to watch [Andrej Karpathy](https://git
 - [Open Computer Use](https://github.com/LLmHub-dev/open-computer-use)
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)
 - [memU: 24/7 Always-On Proactive Memory for AI Agents](https://github.com/NevaMind-AI/memU)
+- [AppMageOS](https://github.com/appmageos/appmageos) - Open-source Linux desktop OS with a built-in assistant that works across the desktop and its apps, with approval modes.
 
 ## Communities and Discussions
 - [LLM Agent Operating System - Rutgers University 2024 - AIOS](https://www.reddit.com/r/LocalLLaMA/comments/1bod1jt/llm_agent_operating_system_rutgers_university/)
